@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Curiously Wired — Feel More. Think Deeper. Say It Out Loud.</title>
   <meta name="description" content="Curiously Wired explores how the brain fires around money, love, adventure, and truth—plus early access to the #OUTLOUD beta voice journal app." />
+  <meta property="og:title" content="Curiously Wired — Feel More. Think Deeper. Say It Out Loud." />
+  <meta property="og:description" content="Curiosity with teeth. Truth with a pulse. Early access to the #OUTLOUD beta voice journal app." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://curiouslywired.com/" />
+  <meta property="og:image" content="https://curiouslywired.com/Frankie%20with%20the%20neon%20sign.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Curiously Wired — Feel More. Think Deeper. Say It Out Loud." />
+  <meta name="twitter:description" content="Curiosity with teeth. Truth with a pulse. Early access to the #OUTLOUD beta voice journal app." />
+  <meta name="twitter:image" content="https://curiouslywired.com/Frankie%20with%20the%20neon%20sign.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -226,6 +235,10 @@
     .signal span:nth-child(3){ height: 55%; animation-delay: .3s; }
     .signal span:nth-child(4){ height: 100%; animation-delay: .4s; }
     .panel-body { padding: var(--space-5); display: grid; gap: var(--space-5); }
+    .hero-photo {
+      width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block;
+      border-radius: var(--radius-lg); border: 1px solid var(--color-border);
+    }
     .panel-card {
       padding: var(--space-5); border-radius: var(--radius-lg);
       background: color-mix(in srgb, var(--color-surface) 84%, transparent);
@@ -432,6 +445,7 @@
             <div class="signal" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
           </div>
           <div class="panel-body">
+            <img class="hero-photo" src="Frankie%20with%20the%20neon%20sign.jpg" alt="Frankie Undistorted with a neon sign" loading="eager">
             <div class="panel-card">
               <strong>#OUTLOUD beta is for the people who process life in loops, in intensity, in sound, in fragments, in full-body yes/no.</strong>
               <p>Voice-note your truth instead of forcing another perfect paragraph. Build a personal clarity mixtape you can replay when your brain starts gaslighting you.</p>
